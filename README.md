@@ -1,13 +1,12 @@
-<h1 align="center">Muhammad Umar</h1>
-<p align="center"><b>Python Backend Developer | Django REST Framework | CS Undergraduate</b></p>
+<p align="center"><img src="./banner.svg" alt="Hi, I am Umar" width="100%" /></p>
+
+<p align="center"><b>Muhammad Umar | Python Backend Developer | Django REST Framework | CS Undergraduate</b></p>
 <p align="center">
 <a href="https://umerasif.me"><img src="https://img.shields.io/badge/Portfolio-2d3a87?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://umerlabs.tech"><img src="https://img.shields.io/badge/SyntaxPDF-8b4513?style=for-the-badge&logo=readthedocs&logoColor=white" alt="SyntaxPDF" /></a>
 <a href="https://www.linkedin.com/in/muhammad-umar-554ba83b6"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="mailto:umarasifmirza439@gmail.com"><img src="https://img.shields.io/badge/Email-911039?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
-
-<p align="center"><img src="./banner.svg" alt="Hi, I am Umar" width="100%" /></p>
 
 <p align="center"><img src="https://prettygit.com/api/card?type=stats&username=umar71-PY&theme=sticker-dark&v=12" alt="GitHub stats" width="100%" /></p>
 
