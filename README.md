@@ -1,10 +1,10 @@
 <h1 align="center">Muhammad Umar</h1>
 <p align="center"><b>Python Backend Developer | Django REST Framework | CS Undergraduate</b></p>
 <p align="center">
-<a href="https://umerasif.me">Portfolio</a> |
-<a href="https://umerlabs.tech">SyntaxPDF</a> |
-<a href="https://www.linkedin.com/in/muhammad-umar-554ba83b6">LinkedIn</a> |
-<a href="mailto:umarasifmirza439@gmail.com">umarasifmirza439@gmail.com</a>
+<a href="https://umerasif.me"><img src="https://img.shields.io/badge/Portfolio-2d3a87?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://umerlabs.tech"><img src="https://img.shields.io/badge/SyntaxPDF-8b4513?style=for-the-badge&logo=readthedocs&logoColor=white" alt="SyntaxPDF" /></a>
+<a href="https://www.linkedin.com/in/muhammad-umar-554ba83b6"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:umarasifmirza439@gmail.com"><img src="https://img.shields.io/badge/Email-911039?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <p align="center"><picture><img src="https://prettygit.com/api/card?type=scene&username=umar71-PY&theme=sticker-dark&v=12" alt="Hero scene" width="100%" /></picture></p>
@@ -17,13 +17,7 @@
 
 <p align="center"><a href="https://github.com/umar71-PY?tab=repositories&amp;sort=stargazers"><picture><img src="https://prettygit.com/api/card?type=languages&username=umar71-PY&theme=sticker-dark&v=12" alt="Top languages" width="100%" /></picture></a></p>
 
-```bash
-$ whoami
-name    Muhammad Umar
-where   Rahim Yar Khan, Pakistan
-now     building Python and Django projects
-stack   Python, Django REST Framework, SQL, Git, Linux
-```
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=39FF88&background=151128&multiline=true&width=800&height=180&lines=%24+whoami;name+%3A+Muhammad+Umar;where+%3A+Rahim+Yar+Khan%2C+Pakistan;now+%3A+building+Python+and+Django+projects;stack+%3A+Python%2C+Django+REST+Framework%2C+SQL%2C+Git%2C+Linux" alt="Animated terminal" /></p>
 
 <h2 align="left">What I ship</h2>
 
