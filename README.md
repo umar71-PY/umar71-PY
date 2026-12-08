@@ -7,6 +7,8 @@
 <a href="mailto:umarasifmirza439@gmail.com"><img src="https://img.shields.io/badge/Email-911039?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
+<p align="center"><img src="./banner.svg" alt="Hi, I am Umar" width="100%" /></p>
+
 <p align="center"><a href="https://github.com/umar71-PY?tab=overview"><picture><img src="https://prettygit.com/api/card?type=stats&username=umar71-PY&theme=sticker-dark&v=12" alt="GitHub stats" width="100%" /></picture></a></p>
 
 <p align="center"><a href="https://github.com/umar71-PY?tab=overview"><picture><img src="https://prettygit.com/api/card?type=activity&username=umar71-PY&theme=sticker-dark&v=12" alt="Contribution activity" width="100%" /></picture></a></p>
