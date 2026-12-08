@@ -7,17 +7,22 @@
 <a href="mailto:umarasifmirza439@gmail.com"><img src="https://img.shields.io/badge/Email-911039?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<p align="center"><picture><img src="https://prettygit.com/api/card?type=scene&username=umar71-PY&theme=sticker-dark&v=12" alt="Hero scene" width="100%" /></picture></p>
-
 <p align="center"><a href="https://github.com/umar71-PY?tab=overview"><picture><img src="https://prettygit.com/api/card?type=stats&username=umar71-PY&theme=sticker-dark&v=12" alt="GitHub stats" width="100%" /></picture></a></p>
 
 <p align="center"><a href="https://github.com/umar71-PY?tab=overview"><picture><img src="https://prettygit.com/api/card?type=activity&username=umar71-PY&theme=sticker-dark&v=12" alt="Contribution activity" width="100%" /></picture></a></p>
 
 <p align="center"><picture><img src="https://prettygit.com/api/card?type=now&username=umar71-PY&theme=sticker-dark&v=12" alt="Now" width="100%" /></picture></p>
 
-<p align="center"><a href="https://github.com/umar71-PY?tab=repositories&amp;sort=stargazers"><picture><img src="https://prettygit.com/api/card?type=languages&username=umar71-PY&theme=sticker-dark&v=12" alt="Top languages" width="100%" /></picture></a></p>
+<h2 align="left">Backend Skills</h2>
 
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=39FF88&background=151128&multiline=true&width=800&height=180&lines=%24+whoami;name+%3A+Muhammad+Umar;where+%3A+Rahim+Yar+Khan%2C+Pakistan;now+%3A+building+Python+and+Django+projects;stack+%3A+Python%2C+Django+REST+Framework%2C+SQL%2C+Git%2C+Linux" alt="Animated terminal" /></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=python,django,fastapi,postgres,sqlite,docker,linux,bash,git,github,postman&theme=dark&perline=6" alt="Backend skills" /></p>
+<p align="center"><img src="https://img.shields.io/badge/Django_REST_Framework-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django REST Framework" /></p>
+
+
+<table align="center">
+<tr><th>umar@zorin: ~</th></tr>
+<tr><td><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=39FF88&background=151128&multiline=true&width=800&height=180&lines=%24+whoami;name+%3A+Muhammad+Umar;where+%3A+Rahim+Yar+Khan%2C+Pakistan;now+%3A+building+Python+and+Django+projects;stack+%3A+Python%2C+Django+REST+Framework%2C+FastAPI%2C+SQL%2C+Git%2C+Linux" alt="Animated terminal" /></td></tr>
+</table>
 
 <h2 align="left">What I ship</h2>
 
