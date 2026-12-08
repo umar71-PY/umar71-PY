@@ -1,4 +1,10 @@
-<p align="center"><img src="./banner.svg" alt="Hi, I am Umar" width="100%" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=260c36&height=220&text=Hi%2C%20I%27m%20UMAR&fontColor=ffffff&fontSize=60&fontAlignY=42&desc=Python%20Backend%20Developer%20building%20APIs%20with%20Django&descSize=20&descAlignY=74" alt="Hi, I am Umar" width="100%" /></p>
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3f1289?style=for-the-badge" alt="Python" />
+<img src="https://img.shields.io/badge/Django-047b3c?style=for-the-badge" alt="Django" />
+<img src="https://img.shields.io/badge/FastAPI-8f4306?style=for-the-badge" alt="FastAPI" />
+<a href="https://github.com/umar71-PY"><img src="https://img.shields.io/badge/%40umar71--PY-ff3b44?style=for-the-badge" alt="@umar71-PY" /></a>
+</p>
 
 <p align="center"><b>Muhammad Umar | Python Backend Developer | Django REST Framework | CS Undergraduate</b></p>
 <p align="center">
