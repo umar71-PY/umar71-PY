@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+  <defs>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="13" cy="13" r="1.8" fill="#4a3d6b"/>
+    </pattern>
+    <linearGradient id="name" x1="0" x2="1">
+      <stop offset="0" stop-color="#c4a1ff"/>
+      <stop offset="0.5" stop-color="#ff8fc7"/>
+      <stop offset="1" stop-color="#ffc46b"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="996" height="296" rx="30" fill="#1e1735"/>
+  <rect x="2" y="2" width="996" height="296" rx="30" fill="url(#dots)" stroke="#33295a" stroke-width="3"/>
+  <g font-family="Fredoka, 'Arial Rounded MT Bold', 'Trebuchet MS', Arial, sans-serif" font-weight="bold" text-anchor="middle">
+    <text x="505" y="142" font-size="88" fill="#0d0a1a">Hi, I'm UMAR</text>
+    <text x="500" y="136" font-size="88" fill="url(#name)">Hi, I'm UMAR</text>
+    <text x="500" y="195" font-size="26" fill="#e9e3ff">Python Backend Developer building APIs with Django</text>
+    <rect x="240" y="223" width="160" height="42" rx="13" fill="#2e3a87"/>
+    <rect x="420" y="223" width="160" height="42" rx="13" fill="#8a4513"/>
+    <rect x="600" y="223" width="160" height="42" rx="13" fill="#00703c"/>
+    <g font-size="20" fill="#ffffff">
+      <text x="320" y="251">Django REST</text>
+      <text x="500" y="251">FastAPI</text>
+      <text x="680" y="251">WebSockets</text>
+    </g>
+  </g>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <text x="120" y="95" font-size="46" fill="#ffc46b">✦</text>
+    <text x="165" y="140" font-size="24" fill="#8fa8ff">✦</text>
+    <text x="875" y="120" font-size="54" fill="#ff8fc7">✦</text>
+    <text x="835" y="65" font-size="28" fill="#7ee2a8">✦</text>
+  </g>
+</svg>
