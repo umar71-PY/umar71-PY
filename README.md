@@ -1,40 +1,30 @@
-<h1 align="center">Hi 👋, I'm Muhammad Umar</h1>
-<h3 align="center">Backend Developer | Python & Django REST Framework</h3>
-<p align="center">🎓 CS Undergrad • 📍 Rahim Yar Khan, Pakistan</p>
+### Hi there 👋 I am Muhammad Umar
 
 ---
 
-## 👨‍💻 About Me
+I am a **Python backend developer** 😎 and CS undergraduate 🎓, working with Django REST Framework and APIs.
 
-```python
-class Developer:
-    name     = "Muhammad Umar"
-    role     = "Backend Developer"
-    stack    = ["Python", "Django", "Django REST Framework", "SQL"]
-    focus    = "Clean and scalable APIs"
-    learning = ["API Design", "OOP", "Git & GitHub"]
-```
+- 🔭 Portfolio: [umerasif.me](https://umerasif.me)
+- 📄 SyntaxPDF: [umerlabs.tech](https://umerlabs.tech)
+- 🌱 Currently learning API design and scalable backend architecture
+- 💬 Ask me about Python, Django and REST APIs
+- 📫 Reach me: [umarasifmirza439@gmail.com](mailto:umarasifmirza439@gmail.com)
+- 💼 LinkedIn: [muhammad-umar](https://www.linkedin.com/in/muhammad-umar-554ba83b6)
 
-## 🛠️ Tech Stack
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=umar71-PY&show_icons=true&theme=radical" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=umar71-PY&layout=compact&theme=radical" alt="Top languages" />
+</p>
 
-**Backend & Database**
+### 🛠️ Tech Stack
+![Skills](https://skillicons.dev/icons?i=python,django,mysql,git,github,vscode,linux)
 
-![Backend](https://skillicons.dev/icons?i=python,django,mysql)
+### 🚀 My Repositories
+- [Student Project](https://github.com/umar71-PY/Studant-Projact-)
+- [AL-TAJ Hair Oil](https://github.com/umar71-PY/AL-TAJ-Hair-Oil)
+- [YT Downloader](https://github.com/umar71-PY/yt-downloader)
+- [Codec AI Bot](https://github.com/umar71-PY/codec1-ai-bot)
+- [Calculator](https://github.com/umar71-PY/Calculator)
+- [Password Manager](https://github.com/umar71-PY/pasword-manager)
 
-**Tools**
-
-![Tools](https://skillicons.dev/icons?i=git,github,vscode,linux)
-
-## 🚀 Featured Projects
-
-| Project | Language |
-|---|---|
-| [YT Downloader](https://github.com/umar71-PY/yt-downloader) | Python |
-| [Student Project](https://github.com/umar71-PY/Studant-Projact-) | Python |
-| [AL-TAJ Hair Oil](https://github.com/umar71-PY/AL-TAJ-Hair-Oil) | Python |
-
-## 📫 Contact
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:umarasifmirza439@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/YOUR_INSTAGRAM)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/YOUR_LINKEDIN)
+➡️ [See all repositories](https://github.com/umar71-PY?tab=repositories)
